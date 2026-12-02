@@ -1,0 +1,11 @@
+Internship_ID,Company,Role,Location,Sector,Required_Skills,Stipend
+I001,TCS,Python Developer,Bangalore,IT,Python SQL,15000
+I002,Infosys,Web Developer,Bangalore,IT,HTML CSS JavaScript,12000
+I003,Wipro,Data Analyst,Hyderabad,IT,Python SQL Excel,10000
+I004,Google,ML Intern,Bangalore,IT,Python MachineLearning SQL,25000
+I005,Apollo,Healthcare Intern,Chennai,Healthcare,Communication Research,10000
+I006,HDFC,Finance Intern,Mumbai,Finance,Excel Finance SQL,12000
+I007,Teach For India,Education Intern,Bangalore,Education,Communication Teaching,8000
+I008,Accenture,AI Intern,Hyderabad,IT,Python MachineLearning,18000
+I009,Cognizant,Java Developer,Bangalore,IT,Java SQL OOP,14000
+I010,Deloitte,Data Science Intern,Mumbai,IT,Python MachineLearning Statistics,20000
